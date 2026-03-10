@@ -1,0 +1,1 @@
+{"uuid":"7bbac55a-13dc-4a49-8f95-1db3efcc2ee0","name":"com.lab8.core.BaseTest.setUp","children":["8f6fbb10-7410-49ac-b471-e5582b633f55"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1773132072492,"stop":1773132078764}],"afters":[],"start":1773132072489,"stop":1773132078764}

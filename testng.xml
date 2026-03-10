@@ -9,17 +9,17 @@
     </groups>
     <test name="UI and WhiteBox Tests">
         <classes>
-            <class name="lab8.tests.TitleTest"/>
-            <class name="lab8.tests.LoginTest"/>
-            <class name="lab8.tests.CartTest"/>
-            <class name="lab8.tests.CheckoutTest"/>
-            <class name="lab8.tests.XepLoaiBranchCoverageTest"/>
-            <class name="lab8.tests.WaterBillBranchCoverageTest"/>
-            <class name="lab8.tests.PhiShipBasisPathTest"/>
-            <class name="lab8.tests.LoanMCDCTest"/>
-            <class name="lab8.tests.PhoneValidatorTest"/>
-            <class name="lab8.tests.TextBoxWhiteBoxTest"/>
-            <class name="lab8.tests.OrderProcessorTest"/>
+            <class name="com.lab8.tests.TitleTest"/>
+            <class name="com.lab8.tests.LoginTest"/>
+            <class name="com.lab8.tests.CartTest"/>
+            <class name="com.lab8.tests.CheckoutTest"/>
+            <class name="com.lab8.tests.AcademicRankerBranchTest"/>
+            <class name="com.lab8.tests.WaterBillTest"/>
+            <class name="com.lab8.tests.PhiShipBasisPathTest"/>
+            <class name="com.lab8.tests.LoanMCDCTest"/>
+            <class name="com.lab8.tests.PhoneValidatorTest"/>
+            <class name="com.lab8.tests.TextBoxWhiteBoxTest"/>
+            <class name="com.lab8.tests.OrderProcessorTest"/>
         </classes>
     </test>
 </suite>
