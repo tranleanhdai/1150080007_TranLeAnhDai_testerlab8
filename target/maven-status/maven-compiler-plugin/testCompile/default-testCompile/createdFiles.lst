@@ -1,0 +1,13 @@
+com\lab8\tests\TextBoxWhiteBoxTest.class
+com\lab8\tests\AcademicRankerBranchTest.class
+com\lab8\tests\LoginTest.class
+com\lab8\tests\CartTest.class
+com\lab8\tests\LoanMCDCTest.class
+com\lab8\tests\TriangleTest.class
+com\lab8\tests\CheckoutTest.class
+com\lab8\tests\TitleTest.class
+com\lab8\core\BaseTest.class
+com\lab8\tests\PhiShipBasisPathTest.class
+com\lab8\tests\OrderProcessorTest.class
+com\lab8\tests\PhoneValidatorTest.class
+com\lab8\tests\WaterBillTest.class

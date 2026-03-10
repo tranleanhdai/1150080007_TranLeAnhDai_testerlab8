@@ -1,0 +1,12 @@
+com\lab8\logic\PhiShip.class
+com\lab8\logic\TriangleClassifier.class
+com\lab8\logic\OrderProcessor.class
+com\lab8\logic\PhoneValidator.class
+com\lab8\pages\TextBoxPage.class
+com\lab8\logic\AcademicRanker.class
+com\lab8\core\DriverFactory.class
+com\lab8\logic\WaterBill.class
+com\lab8\model\Item.class
+com\lab8\pages\LoginPage.class
+com\lab8\pages\CartPage.class
+com\lab8\logic\LoanValidator.class

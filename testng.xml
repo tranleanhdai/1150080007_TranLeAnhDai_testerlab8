@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Lab8_Suite" verbose="1" parallel="classes" thread-count="2">
+    <parameter name="baseUrl" value="https://www.saucedemo.com"/>
+    <groups>
+        <run>
+            <include name="smoke"/>
+            <include name="regression"/>
+        </run>
+    </groups>
+    <test name="UI and WhiteBox Tests">
+        <classes>
+            <class name="lab8.tests.TitleTest"/>
+            <class name="lab8.tests.LoginTest"/>
+            <class name="lab8.tests.CartTest"/>
+            <class name="lab8.tests.CheckoutTest"/>
+            <class name="lab8.tests.XepLoaiBranchCoverageTest"/>
+            <class name="lab8.tests.WaterBillBranchCoverageTest"/>
+            <class name="lab8.tests.PhiShipBasisPathTest"/>
+            <class name="lab8.tests.LoanMCDCTest"/>
+            <class name="lab8.tests.PhoneValidatorTest"/>
+            <class name="lab8.tests.TextBoxWhiteBoxTest"/>
+            <class name="lab8.tests.OrderProcessorTest"/>
+        </classes>
+    </test>
+</suite>
